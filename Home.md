@@ -1,2 +1,2 @@
 Welcome to the Sample wiki!
-![](/home/noc/Desktop/test.jpg)
+[/home/noc/Desktop/test.jpg]
